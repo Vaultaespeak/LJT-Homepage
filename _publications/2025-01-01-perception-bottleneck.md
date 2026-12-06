@@ -11,4 +11,4 @@ citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxia
 
 Junteng Liu is the first author.
 
-Code: [Vision4Chart](https://github.com/Vicent0205/Vision4Chart)
+Code: [Vision4Chart](https://github.com/hkust-nlp/Vision4Chart)
