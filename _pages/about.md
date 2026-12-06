@@ -43,11 +43,11 @@ Junteng Liu is a first-year Ph.D. candidate in Computer Science at the **Hong Ko
 A complete list is also available on the [Publications]({{ '/publications/' | relative_url }}) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** *arXiv*, 2025.
-   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
+   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Code: [SynLogic](https://github.com/MiniMax-AI/SynLogic).
 2. **On the Perception Bottleneck of VLMs for Chart Understanding.** *arXiv*, 2025.
-   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code: [Vision4Chart](https://github.com/Vicent0205/Vision4Chart).
+   Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code: [Vision4Chart](https://github.com/hkust-nlp/Vision4Chart).
 3. **On the Universal Truthfulness Hyperplane Inside LLMs.** *EMNLP 2024*.
-   Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. Code: [Universal_Truthfulness_Hyperplane](https://github.com/Vicent0205/Universal_Truthfulness_Hyperplane).
+   Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. Code: [Universal_Truthfulness_Hyperplane](https://github.com/hkust-nlp/Universal_Truthfulness_Hyperplane).
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.** *ICML 2024*.
    Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.** *NeurIPS 2023*.
